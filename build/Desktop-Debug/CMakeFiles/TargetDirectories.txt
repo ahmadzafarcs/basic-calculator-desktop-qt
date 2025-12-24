@@ -1,0 +1,9 @@
+/home/ahmad/Desktop/development/desktop-apps/first-project/build/Desktop-Debug/CMakeFiles/first-project.dir
+/home/ahmad/Desktop/development/desktop-apps/first-project/build/Desktop-Debug/CMakeFiles/edit_cache.dir
+/home/ahmad/Desktop/development/desktop-apps/first-project/build/Desktop-Debug/CMakeFiles/rebuild_cache.dir
+/home/ahmad/Desktop/development/desktop-apps/first-project/build/Desktop-Debug/CMakeFiles/list_install_components.dir
+/home/ahmad/Desktop/development/desktop-apps/first-project/build/Desktop-Debug/CMakeFiles/install.dir
+/home/ahmad/Desktop/development/desktop-apps/first-project/build/Desktop-Debug/CMakeFiles/install/local.dir
+/home/ahmad/Desktop/development/desktop-apps/first-project/build/Desktop-Debug/CMakeFiles/install/strip.dir
+/home/ahmad/Desktop/development/desktop-apps/first-project/build/Desktop-Debug/CMakeFiles/first-project_autogen_timestamp_deps.dir
+/home/ahmad/Desktop/development/desktop-apps/first-project/build/Desktop-Debug/CMakeFiles/first-project_autogen.dir

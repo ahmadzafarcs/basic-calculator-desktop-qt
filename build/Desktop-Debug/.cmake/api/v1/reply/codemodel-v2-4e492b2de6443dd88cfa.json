@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-753bc062af8b31997786.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "first-project",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "first-project::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first-project-Debug-7c02d2a06d4ec7779687.json",
+					"name" : "first-project",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first-project_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first-project_autogen-Debug-167df233241463030986.json",
+					"name" : "first-project_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first-project_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first-project_autogen_timestamp_deps-Debug-9111ffe9ae4be3b1c2a9.json",
+					"name" : "first-project_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ahmad/Desktop/development/desktop-apps/first-project/build/Desktop-Debug",
+		"source" : "/home/ahmad/Desktop/development/desktop-apps/first-project"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
